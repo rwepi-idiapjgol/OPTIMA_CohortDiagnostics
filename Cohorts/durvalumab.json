@@ -1,0 +1,209 @@
+{
+  "ConceptSets": [
+    {
+      "id": 11,
+      "name": "durvalumab",
+      "expression": {
+        "items": [
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "CONCEPT_CODE": "1919503",
+              "CONCEPT_ID": 1594034,
+              "CONCEPT_NAME": "durvalumab",
+              "DOMAIN_ID": "Drug",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "RxNorm"
+            },
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "65363",
+              "CONCEPT_ID": 1525117,
+              "CONCEPT_NAME": "Cisplatin and Docetaxel (DC) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "15243",
+              "CONCEPT_ID": 1524839,
+              "CONCEPT_NAME": "Cisplatin and Gemcitabine (GC) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "7161",
+              "CONCEPT_ID": 911995,
+              "CONCEPT_NAME": "Durvalumab and Tremelimumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "49859",
+              "CONCEPT_ID": 42542396,
+              "CONCEPT_NAME": "Carboplatin and Etoposide (CE) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "49885",
+              "CONCEPT_ID": 42542398,
+              "CONCEPT_NAME": "Cisplatin and Etoposide (EP) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "65363",
+              "CONCEPT_ID": 1525117,
+              "CONCEPT_NAME": "Cisplatin and Docetaxel (DC) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "15243",
+              "CONCEPT_ID": 1524839,
+              "CONCEPT_NAME": "Cisplatin and Gemcitabine (GC) and Durvalumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "Regimen",
+              "CONCEPT_CODE": "7161",
+              "CONCEPT_ID": 911995,
+              "CONCEPT_NAME": "Durvalumab and Tremelimumab",
+              "DOMAIN_ID": "Regimen",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "VOCABULARY_ID": "HemOnc"
+            },
+            "isExcluded": true,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_CLASS_ID": "ATC 5th",
+              "CONCEPT_CODE": "L01FF03",
+              "CONCEPT_ID": 954963,
+              "CONCEPT_NAME": "durvalumab; parenteral",
+              "DOMAIN_ID": "Drug",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "STANDARD_CONCEPT": "C",
+              "STANDARD_CONCEPT_CAPTION": "Classification",
+              "VOCABULARY_ID": "ATC",
+              "VALID_START_DATE": "2022-01-01",
+              "VALID_END_DATE": "2099-12-31"
+            },
+            "includeDescendants": true
+          }
+        ]
+      }
+    }
+  ],
+  "PrimaryCriteria": {
+    "CriteriaList": [
+      {
+        "DrugExposure": {
+          "CodesetId": 11
+        }
+      }
+    ],
+    "ObservationWindow": {
+      "PriorDays": 0,
+      "PostDays": 0
+    },
+    "PrimaryCriteriaLimit": {
+      "Type": "All"
+    }
+  },
+  "QualifiedLimit": {
+    "Type": "First"
+  },
+  "ExpressionLimit": {
+    "Type": "All"
+  },
+  "InclusionRules": [],
+  "EndStrategy": {
+    "CustomEra": {
+      "DrugCodesetId": 11,
+      "GapDays": 1,
+      "Offset": 0
+    }
+  },
+  "CensoringCriteria": [],
+  "CollapseSettings": {
+    "CollapseType": "ERA",
+    "EraPad": 0
+  },
+  "CensorWindow": {},
+  "cdmVersionRange": ">=5.0.0"
+}
