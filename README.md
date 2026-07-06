@@ -1,39 +1,34 @@
-# CohortDiagnostics Time Trends in Cancer
-This code is designed to run cohort diagnostics on the following outcome cohorts for the Time Trends in Cancer study:
-- Lip, oral cavity
-- Salivary glands
-- Oropharynx
-- Nasopharynx
-- Hypopharynx
-- Esophagus
-- Stomach
-- Colorectal (colon, rectum and anus)
-- Liver (including intrahepatic bile ducts)
-- Gallbladder
-- Pancreas
-- Larynx
-- Lung (including trachea and bronchus)
-- Melanoma of skin
-- NMSC (excluding basal cell carcinoma)
-- Mesothelioma
-- Kaposi sarcoma
-- Female breast
-- Vulva
-- Vagina
-- Cervix uteri
-- Corpus uteri
-- Ovary
-- Penis
-- Prostate
-- Testis
-- Kidney (including renal pelvis)
-- Bladder
-- Brain, central nervous system
-- Thyroid
-- Hodgkin lymphoma
-- Non-Hodgkin lymphoma
-- Multiple myeloma (including immunoproliferative diseases)
-- Leukemia
+# CohortDiagnostics OPTIMA Small Cell Lung Cancer
+This code is designed to run cohort diagnostics on the following outcome cohorts for the SCLC OPTIMA study:
+- SCLC
+- SCLC limited stage
+- SCLC extensive stage
+- SCLC stage 1
+- SCLC stage 2
+- SCLC stage 3
+- SCLC stage 4
+- SCLC stage 1 clinical
+- SCLC stage 2 clinical
+- SCLC stage 3 clinical
+- SCLC stage 4 clinical
+- SCLC stage 1 pathological
+- SCLC stage 2 pathological
+- SCLC stage 3 pathological
+- SCLC stage 4 pathological
+- Chemotherapy
+- Radiotherapy
+- Surgery
+- Immunotherapy
+- Cisplatin
+- Etoposide
+- Durvalumab
+- PCI radiotherapy
+- Stereotactic radiotherapy
+- Intensity modulated radiotherapy
+- Conformal radiotherapy
+- Sleeve resection
+- Lobectomy
+- Lung excision 
 
 ## To Run
 1) Download this entire repository. You can do this by selecting Code > Download ZIP or by using GitHub Desktop. 
